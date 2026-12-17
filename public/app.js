@@ -15,8 +15,13 @@ function escapeHtml(str) {
 
 
 const holidays = [
-  ["2026-11-23", "Commencement of semester"],
-  ["2026-11-24", "Guru Nanak Jayanti"],
+  ["2026-11-28", "Classes cancelled — study tour"],
+  ["2026-11-29", "Classes cancelled — study tour"],
+  ["2026-11-30", "Classes cancelled — study tour"],
+  ["2026-12-01", "Classes cancelled — study tour"],
+  ["2026-12-02", "Classes cancelled — study tour"],
+  ["2026-12-03", "Classes cancelled — study tour"],
+  ["2026-12-04", "Classes cancelled — study tour"],
   ["2026-12-25", "Christmas vacation"],
   ["2026-12-26", "Christmas vacation"],
   ["2026-12-27", "Christmas vacation"],

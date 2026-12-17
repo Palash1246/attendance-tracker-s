@@ -325,8 +325,7 @@ During elective week (January 4–8), course 621 occupies Tuesday’s second hal
 
 | Date | Event |
 |---|---|
-| 2026-11-23 | Semester commencement |
-| 2026-11-24 | Guru Nanak Jayanti |
+| 2026-11-28 – 2026-12-04 | Classes cancelled for study tour |
 | 2026-12-25 – 31 | Christmas vacation |
 | 2027-01-11 – 16 | Rachana Sansad exhibition week |
 | 2027-01-26 | Republic Day |
