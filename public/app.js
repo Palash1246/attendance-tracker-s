@@ -1,6 +1,6 @@
 const semester = {
-  start: "2026-06-01",
-  end: "2026-10-16",
+  start: "2026-11-23",
+  end: "2027-04-02",
 };
 
 function escapeHtml(str) {
@@ -15,63 +15,65 @@ function escapeHtml(str) {
 
 
 const holidays = [
-  ["2026-06-01", "Bakri Id / commencement day"],
-  ["2026-06-02", "Elective week"],
-  ["2026-06-03", "Elective week"],
-  ["2026-06-04", "Elective week"],
-  ["2026-06-05", "Elective week"],
-  ["2026-06-06", "Elective week"],
-  ["2026-06-07", "Elective week"],
-  ["2026-06-08", "Elective week"],
-  ["2026-06-26", "Moharram"],
-  ["2026-08-15", "Independence Day / Parsi New Year"],
-  ["2026-08-26", "Id-e-Milad"],
-  ["2026-09-14", "Ganesh Chaturthi"],
-  ["2026-09-15", "Ganpati vacation"],
-  ["2026-09-16", "Ganpati vacation"],
-  ["2026-09-17", "Ganpati vacation"],
-  ["2026-09-18", "Ganpati vacation"],
-  ["2026-09-25", "Anant Chaturdashi"],
-  ["2026-10-02", "Gandhi Jayanti"],
-  ["2026-10-16", "End of semester"],
+  ["2026-11-23", "Commencement of semester"],
+  ["2026-11-24", "Guru Nanak Jayanti"],
+  ["2026-12-25", "Christmas vacation"],
+  ["2026-12-26", "Christmas vacation"],
+  ["2026-12-27", "Christmas vacation"],
+  ["2026-12-28", "Christmas vacation"],
+  ["2026-12-29", "Christmas vacation"],
+  ["2026-12-30", "Christmas vacation"],
+  ["2026-12-31", "Christmas vacation"],
+  ["2027-01-11", "Rachana Sansad exhibition week"],
+  ["2027-01-12", "Rachana Sansad exhibition week"],
+  ["2027-01-13", "Rachana Sansad exhibition week"],
+  ["2027-01-14", "Rachana Sansad exhibition week"],
+  ["2027-01-15", "Rachana Sansad exhibition week"],
+  ["2027-01-16", "Rachana Sansad exhibition week"],
+  ["2027-01-26", "Republic Day"],
+  ["2027-02-19", "Chhatrapati Shivaji Maharaj Jayanti"],
+  ["2027-03-06", "Mahashivratri"],
+  ["2027-03-09", "Ramzan Id"],
+  ["2027-03-22", "Holi / Rangpanchami"],
+  ["2027-03-26", "Good Friday"],
+  ["2027-03-31", "Holiday (marked red, not named on calendar)"],
+  ["2027-04-02", "End of semester; closing of internal marks"],
 ];
 
 const courses = {
-  AD: { name: "Architectural Design", code: "Studio" },
-  ABC: { name: "Architectural Building Construction III", code: "Studio + lecture" },
-  HUM: { name: "Humanities", code: "Lecture" },
-  ARD: { name: "Architectural Representation & Detailing", code: "Studio" },
-  AT3: { name: "Architectural Theory 3", code: "Lecture" },
-  ABS: { name: "Architectural Building Services", code: "Studio" },
-  ALD: { name: "Landscaping & Allied Design", code: "Studio" },
-  TDS: { name: "Theory & Design of Structures", code: "Lecture" },
-  CF: { name: "College Projects", code: "Sem V" },
+  "601": { name: "Architectural Design Studio 5 & 6", code: "Studio" },
+  "602": { name: "Allied Design Studio 6 (Landscape)", code: "Studio" },
+  "603": { name: "Architectural Building Construction 6", code: "Lecture" },
+  "604": { name: "Theory & Design of Structures 5 & 6", code: "Lecture" },
+  "605": { name: "Humanities 5 & 6", code: "Lecture" },
+  "607": { name: "Architectural Representation & Detailing 6 (Working Drawing)", code: "Studio" },
+  "608": { name: "Architectural Building Services 3 & 4", code: "Studio" },
+  "620": { name: "College Projects 6", code: "Project" },
+  "621": { name: "Elective 6", code: "Elective" },
 };
 
 const weeklySchedule = {
   1: [ // Monday
-    { course: "ARD", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
-    { course: "ARD", start: "11:00 AM", end: "12:30 PM", type: "Studio" },
-    { course: "AT3", start: "12:30 PM", end: "2:00 PM",  type: "Lecture" },
+    { course: "603", start: "7:30 AM", end: "10:30 AM", type: "Lecture" },
+    { course: "607", start: "11:00 AM", end: "2:00 PM", type: "Studio" },
   ],
   2: [ // Tuesday
-    { course: "AD",  start: "7:30 AM", end: "10:30 AM", type: "Studio" },
-    { course: "HUM", start: "11:00 AM", end: "2:00 PM",  type: "Lecture" },
+    { course: "601", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
+    { course: "605", start: "11:00 AM", end: "2:00 PM", type: "Lecture" },
   ],
   3: [ // Wednesday
-    { course: "ABS", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
-    { course: "ALD", start: "11:00 AM", end: "2:00 PM",  type: "Studio" },
+    { course: "608", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
+    { course: "602", start: "11:00 AM", end: "2:00 PM", type: "Studio" },
   ],
   4: [ // Thursday
-    { course: "ABC", start: "7:30 AM", end: "10:30 AM", type: "Lecture / studio" },
-    { course: "TDS", start: "11:00 AM", end: "2:00 PM",  type: "Lecture" },
+    { course: "607", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
+    { course: "604", start: "11:00 AM", end: "2:00 PM", type: "Lecture" },
   ],
   5: [ // Friday
-    { course: "AD",  start: "7:30 AM", end: "10:30 AM", type: "Studio" },
-    { course: "CF",  start: "11:00 AM", end: "2:00 PM", type: "Lecture block" },
+    { course: "601", start: "7:30 AM", end: "10:30 AM", type: "Studio" },
+    { course: "620", start: "11:00 AM", end: "2:00 PM", type: "Project" },
   ],
 };
-
 const holidayMap = new Map(holidays);
 const localSessionKey = "attendance-guard-session";
 const localStatePrefix = "attendance-guard-state:";
@@ -397,7 +399,7 @@ function showWelcome() {
   if (session?.username === "admin") {
     els.welcomeDate.textContent = longDate(selectedDate);
     els.welcomeHint.textContent = "Admin Terminal Access.";
-    els.semesterRange.textContent = "Managing Academy of Architecture Sem V";
+    els.semesterRange.textContent = "Managing Academy of Architecture Sem VI";
   } else {
     els.targetAttendance.value = state.target;
     updateWelcomePreview();
@@ -960,7 +962,7 @@ function renderWeekly() {
     const dateKey = toKey(date);
     const isToday = dateKey === toKey(today);
     const isHol = holidayMap.has(dateKey);
-    const slots = weeklySchedule[index] || [];
+    const slots = getClassesForDate(date);
 
     return `
           <div class="week-day-col${isToday ? " week-today" : ""}${isHol ? " week-holiday" : ""}"
@@ -1016,7 +1018,12 @@ function renderWeekly() {
 function getClassesForDate(date) {
   const key = toKey(date);
   if (holidayMap.has(key)) return [];
-  return weeklySchedule[date.getDay()] || [];
+  const classes = weeklySchedule[date.getDay()] || [];
+  // Elective 6 occupies Tuesday second half during elective week.
+  if (key >= "2027-01-04" && key <= "2027-01-08" && date.getDay() === 2) {
+    return classes.map(item => item.course === "605" ? { ...item, course: "621", type: "Elective" } : item);
+  }
+  return classes;
 }
 
 function getSemesterMonths() {
@@ -1038,7 +1045,7 @@ function getInitialDate() {
   const start = parseDate(semester.start);
   const end = parseDate(semester.end);
   if (real >= start && real <= end) return real;
-  return parseDate("2026-06-15");
+  return parseDate("2027-01-20");
 }
 
 function setStatus(date, item, field, value) {
@@ -1094,15 +1101,15 @@ function shortDate(date) {
 let adminUsersData = [];
 
 const userColors = [
-  "var(--course-AD)",
-  "var(--course-ABC)",
-  "var(--course-HUM)",
-  "var(--course-ARD)",
-  "var(--course-AT3)",
-  "var(--course-ABS)",
-  "var(--course-ALD)",
-  "var(--course-TDS)",
-  "var(--course-CF)",
+  "var(--course-601)",
+  "var(--course-602)",
+  "var(--course-603)",
+  "var(--course-604)",
+  "var(--course-605)",
+  "var(--course-607)",
+  "var(--course-608)",
+  "var(--course-620)",
+  "var(--course-621)",
 ];
 
 function getUserColor(username) {
@@ -1598,15 +1605,15 @@ function renderAdminStats() {
             ${metrics.overallPercent}%
           </span>
         </td>
-        <td>${formatCoursePercent("AD")}</td>
-        <td>${formatCoursePercent("ABC")}</td>
-        <td>${formatCoursePercent("HUM")}</td>
-        <td>${formatCoursePercent("ARD")}</td>
-        <td>${formatCoursePercent("AT3")}</td>
-        <td>${formatCoursePercent("ABS")}</td>
-        <td>${formatCoursePercent("ALD")}</td>
-        <td>${formatCoursePercent("TDS")}</td>
-        <td>${formatCoursePercent("CF")}</td>
+        <td>${formatCoursePercent("601")}</td>
+        <td>${formatCoursePercent("602")}</td>
+        <td>${formatCoursePercent("603")}</td>
+        <td>${formatCoursePercent("604")}</td>
+        <td>${formatCoursePercent("605")}</td>
+        <td>${formatCoursePercent("607")}</td>
+        <td>${formatCoursePercent("608")}</td>
+        <td>${formatCoursePercent("620")}</td>
+        <td>${formatCoursePercent("621")}</td>
         <td>${metrics.totalHeld}</td>
         <td style="color: var(--status-good); font-weight: bold;">${metrics.totalAttended}</td>
         <td style="color: var(--status-danger);">${metrics.totalMissed}</td>

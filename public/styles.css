@@ -38,15 +38,15 @@ body[data-theme="forest"] {
   --accent-strong: var(--sidebar-bg);
 
   /* ── per-course left-strip colors (solid, unmixed) ── */
-  --course-AD:   #839958;   /* Architectural Design              → moss      */
-  --course-ABC:  #7AB8C4;   /* Building Construction             → teal      */
-  --course-HUM:  #C9B87A;   /* Humanities                        → sand      */
-  --course-ARD:  #9E7BAA;   /* Representation & Detailing        → mauve     */
-  --course-AT3:  #C4A05A;   /* Architectural Theory 3            → amber     */
-  --course-ABS:  #7A94B0;   /* Building Services                 → slate     */
-  --course-ALD:  #6BAA8A;   /* Landscaping & Allied Design       → sage      */
-  --course-TDS:  #7E9EBF;   /* Theory & Design of Structures     → steel     */
-  --course-CF:   #C97B6E;   /* College Projects                  → rose      */
+  --course-601:   #839958;   /* Architectural Design              → moss      */
+  --course-602:  #7AB8C4;   /* Building Construction             → teal      */
+  --course-603:  #C9B87A;   /* Humanities                        → sand      */
+  --course-604:  #9E7BAA;   /* Representation & Detailing        → mauve     */
+  --course-605:  #C4A05A;   /* Architectural Theory 3            → amber     */
+  --course-607:  #7A94B0;   /* Building Services                 → slate     */
+  --course-608:  #6BAA8A;   /* Landscaping & Allied Design       → sage      */
+  --course-620:  #7E9EBF;   /* Theory & Design of Structures     → steel     */
+  --course-621:   #C97B6E;   /* College Projects                  → rose      */
 
   /* ── Wordle theme palette ── */
   --wordle-correct:      #50FF47;
@@ -107,15 +107,15 @@ body[data-theme="rose"] {
   --accent-strong: var(--sidebar-bg);
 
   /* per-course colors */
-  --course-AD:   #8AAF90;
-  --course-ABC:  #A8C4B8;
-  --course-HUM:  #C4AA7A;
-  --course-ARD:  #B08AAA;
-  --course-AT3:  #C8AA72;   /* Architectural Theory 3 */
-  --course-ABS:  #9AAFC0;   /* Building Services */
-  --course-ALD:  #7AAF98;   /* Landscaping & Allied Design */
-  --course-TDS:  #9CB8C8;   /* Theory & Design of Structures */
-  --course-CF:   #C97B6E;
+  --course-601:   #8AAF90;
+  --course-602:  #A8C4B8;
+  --course-603:  #C4AA7A;
+  --course-604:  #B08AAA;
+  --course-605:  #C8AA72;   /* Architectural Theory 3 */
+  --course-607:  #9AAFC0;   /* Building Services */
+  --course-608:  #7AAF98;   /* Landscaping & Allied Design */
+  --course-620:  #9CB8C8;   /* Theory & Design of Structures */
+  --course-621:   #C97B6E;
 
   /* ── Wordle theme palette ── */
   --wordle-correct:      #FF476F;
@@ -617,15 +617,15 @@ input[type="range"] {
 }
 
 /* Per-course strip colors */
-.summary-card[data-course="AD"]::before   { background: var(--course-AD);   }
-.summary-card[data-course="ABC"]::before  { background: var(--course-ABC);  }
-.summary-card[data-course="HUM"]::before  { background: var(--course-HUM);  }
-.summary-card[data-course="ARD"]::before  { background: var(--course-ARD);  }
-.summary-card[data-course="AT3"]::before  { background: var(--course-AT3);  }
-.summary-card[data-course="ABS"]::before  { background: var(--course-ABS);  }
-.summary-card[data-course="ALD"]::before  { background: var(--course-ALD);  }
-.summary-card[data-course="TDS"]::before  { background: var(--course-TDS);  }
-.summary-card[data-course="CF"]::before   { background: var(--course-CF);   }
+.summary-card[data-course="601"]::before   { background: var(--course-601);   }
+.summary-card[data-course="602"]::before  { background: var(--course-602);  }
+.summary-card[data-course="603"]::before  { background: var(--course-603);  }
+.summary-card[data-course="604"]::before  { background: var(--course-604);  }
+.summary-card[data-course="605"]::before  { background: var(--course-605);  }
+.summary-card[data-course="607"]::before  { background: var(--course-607);  }
+.summary-card[data-course="608"]::before  { background: var(--course-608);  }
+.summary-card[data-course="620"]::before  { background: var(--course-620);  }
+.summary-card[data-course="621"]::before   { background: var(--course-621);   }
 
 /* Every 3rd card — no right border */
 .summary-card:nth-child(3n) { border-right: none; }
@@ -668,15 +668,15 @@ input[type="range"] {
 .progress-fill.danger { background: var(--red);   }
 
 /* Color the fill to match the course strip */
-.summary-card[data-course="AD"]   .progress-fill { background: var(--course-AD);   }
-.summary-card[data-course="ABC"]  .progress-fill { background: var(--course-ABC);  }
-.summary-card[data-course="HUM"]  .progress-fill { background: var(--course-HUM);  }
-.summary-card[data-course="ARD"]  .progress-fill { background: var(--course-ARD);  }
-.summary-card[data-course="AT3"]  .progress-fill { background: var(--course-AT3);  }
-.summary-card[data-course="ABS"]  .progress-fill { background: var(--course-ABS);  }
-.summary-card[data-course="ALD"]  .progress-fill { background: var(--course-ALD);  }
-.summary-card[data-course="TDS"]  .progress-fill { background: var(--course-TDS);  }
-.summary-card[data-course="CF"]   .progress-fill { background: var(--course-CF);   }
+.summary-card[data-course="601"]   .progress-fill { background: var(--course-601);   }
+.summary-card[data-course="602"]  .progress-fill { background: var(--course-602);  }
+.summary-card[data-course="603"]  .progress-fill { background: var(--course-603);  }
+.summary-card[data-course="604"]  .progress-fill { background: var(--course-604);  }
+.summary-card[data-course="605"]  .progress-fill { background: var(--course-605);  }
+.summary-card[data-course="607"]  .progress-fill { background: var(--course-607);  }
+.summary-card[data-course="608"]  .progress-fill { background: var(--course-608);  }
+.summary-card[data-course="620"]  .progress-fill { background: var(--course-620);  }
+.summary-card[data-course="621"]   .progress-fill { background: var(--course-621);   }
 
 /* Still allow danger override to show red when below target */
 .summary-card .progress-fill.danger { background: var(--red); }
@@ -906,15 +906,15 @@ input[type="range"] {
   border-radius: 0;
 }
 
-.class-item[data-course="AD"]::before   { background: var(--course-AD);   }
-.class-item[data-course="ABC"]::before  { background: var(--course-ABC);  }
-.class-item[data-course="HUM"]::before  { background: var(--course-HUM);  }
-.class-item[data-course="ARD"]::before  { background: var(--course-ARD);  }
-.class-item[data-course="AT3"]::before  { background: var(--course-AT3);  }
-.class-item[data-course="ABS"]::before  { background: var(--course-ABS);  }
-.class-item[data-course="ALD"]::before  { background: var(--course-ALD);  }
-.class-item[data-course="TDS"]::before  { background: var(--course-TDS);  }
-.class-item[data-course="CF"]::before   { background: var(--course-CF);   }
+.class-item[data-course="601"]::before   { background: var(--course-601);   }
+.class-item[data-course="602"]::before  { background: var(--course-602);  }
+.class-item[data-course="603"]::before  { background: var(--course-603);  }
+.class-item[data-course="604"]::before  { background: var(--course-604);  }
+.class-item[data-course="605"]::before  { background: var(--course-605);  }
+.class-item[data-course="607"]::before  { background: var(--course-607);  }
+.class-item[data-course="608"]::before  { background: var(--course-608);  }
+.class-item[data-course="620"]::before  { background: var(--course-620);  }
+.class-item[data-course="621"]::before   { background: var(--course-621);   }
 
 .class-time {
   font-size: 0.67rem;
@@ -1131,15 +1131,15 @@ input[type="range"] {
   width: 3px;
 }
 
-.week-slot[data-course="AD"]::before   { background: var(--course-AD);   }
-.week-slot[data-course="ABC"]::before  { background: var(--course-ABC);  }
-.week-slot[data-course="HUM"]::before  { background: var(--course-HUM);  }
-.week-slot[data-course="ARD"]::before  { background: var(--course-ARD);  }
-.week-slot[data-course="AT3"]::before  { background: var(--course-AT3);  }
-.week-slot[data-course="ABS"]::before  { background: var(--course-ABS);  }
-.week-slot[data-course="ALD"]::before  { background: var(--course-ALD);  }
-.week-slot[data-course="TDS"]::before  { background: var(--course-TDS);  }
-.week-slot[data-course="CF"]::before   { background: var(--course-CF);   }
+.week-slot[data-course="601"]::before   { background: var(--course-601);   }
+.week-slot[data-course="602"]::before  { background: var(--course-602);  }
+.week-slot[data-course="603"]::before  { background: var(--course-603);  }
+.week-slot[data-course="604"]::before  { background: var(--course-604);  }
+.week-slot[data-course="605"]::before  { background: var(--course-605);  }
+.week-slot[data-course="607"]::before  { background: var(--course-607);  }
+.week-slot[data-course="608"]::before  { background: var(--course-608);  }
+.week-slot[data-course="620"]::before  { background: var(--course-620);  }
+.week-slot[data-course="621"]::before   { background: var(--course-621);   }
 
 .week-slot-time {
   display: block;

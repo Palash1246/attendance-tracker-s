@@ -1,6 +1,6 @@
 # λ ATTENDANCE GUARD
 
-A personal attendance tracker for **Academy of Architecture · Semester V** students. Keep your attendance safely above 75%, plan unavoidable bunks, and know exactly how much room you have before the semester closes.
+A personal attendance tracker for **Academy of Architecture · Semester VI** students. Keep your attendance safely above 75%, plan unavoidable bunks, and know exactly how much room you have before the semester closes.
 
 ---
 
@@ -293,56 +293,52 @@ Returns `200` with `{ success: true, username: "sanika", blocked: true }` on suc
 
 ## Semester Configuration
 
-The semester is defined at the top of `app.js`:
-
-```js
-const semester = {
-  start: "2026-06-01",
-  end:   "2026-10-16",
-};
-```
+The active semester runs **November 23, 2026 – April 2, 2027**. Its dates, courses, holidays, and weekly timetable are defined at the top of `public/app.js`.
 
 ### Courses
 
-| Code | Name | Type |
-|---|---|---|
-| `AD`  | Architectural Design | Studio |
-| `ABC` | Architectural Building Construction III | Studio + lecture |
-| `HUM` | Humanities | Lecture |
-| `ARD` | Architectural Representation & Detailing | Studio |
-| `AT3` | Architectural Theory 3 | Lecture |
-| `ABS` | Architectural Building Services | Studio |
-| `ALD` | Landscaping & Allied Design | Studio |
-| `TDS` | Theory & Design of Structures | Lecture |
-| `CF`  | College Projects | Sem V |
+| Code | Name |
+|---|---|
+| `601` | Architectural Design Studio 5 & 6 |
+| `602` | Allied Design Studio 6 (Landscape) |
+| `603` | Architectural Building Construction 6 |
+| `604` | Theory & Design of Structures 5 & 6 |
+| `605` | Humanities 5 & 6 |
+| `607` | Architectural Representation & Detailing 6 (Working Drawing) |
+| `608` | Architectural Building Services 3 & 4 |
+| `620` | College Projects 6 |
+| `621` | Elective 6 |
 
 ### Weekly Schedule
 
-| Day | Slot 1 (7:30 AM – 10:30 AM) | Slot 2 (11:00 AM – 12:30 PM / 2:00 PM) | Slot 3 (12:30 PM – 2:00 PM) |
-|---|---|---|---|
-| Monday | ARD Studio | ARD Studio (11:00 AM – 12:30 PM) | AT3 Lecture (12:30 PM – 2:00 PM) |
-| Tuesday | AD Studio | HUM Lecture (11:00 AM – 2:00 PM) | — |
-| Wednesday | ABS Studio | ALD Studio (11:00 AM – 2:00 PM) | — |
-| Thursday | ABC Lecture/Studio | TDS Lecture (11:00 AM – 2:00 PM) | — |
-| Friday | AD Studio | CF (College Projects) (11:00 AM – 2:00 PM) | — |
+| Day | 7:30 AM – 10:30 AM | 11:00 AM – 2:00 PM |
+|---|---|---|
+| Monday | 603 — Architectural Building Construction 6 | 607 — Architectural Representation & Detailing 6 |
+| Tuesday | 601 — Architectural Design Studio 5 & 6 | 605 — Humanities 5 & 6 |
+| Wednesday | 608 — Architectural Building Services 3 & 4 | 602 — Allied Design Studio 6 |
+| Thursday | 607 — Architectural Representation & Detailing 6 | 604 — Theory & Design of Structures 5 & 6 |
+| Friday | 601 — Architectural Design Studio 5 & 6 | 620 — College Projects 6 |
 
-### Holidays
+During elective week (January 4–8), course 621 occupies Tuesday’s second half in place of course 605. No classes are scheduled during the Rachana Sansad exhibition week (January 11–16).
+
+### Holidays and No-Class Dates
 
 | Date | Event |
 |---|---|
-| 2026-06-01 | Bakri Id / Commencement day |
-| 2026-06-02 – 08 | Elective week |
-| 2026-06-26 | Moharram |
-| 2026-08-15 | Independence Day / Parsi New Year |
-| 2026-08-26 | Id-e-Milad |
-| 2026-09-14 | Ganesh Chaturthi |
-| 2026-09-15 – 18 | Ganpati vacation |
-| 2026-09-25 | Anant Chaturdashi |
-| 2026-10-02 | Gandhi Jayanti |
-| 2026-10-16 | End of semester |
+| 2026-11-23 | Semester commencement |
+| 2026-11-24 | Guru Nanak Jayanti |
+| 2026-12-25 – 31 | Christmas vacation |
+| 2027-01-11 – 16 | Rachana Sansad exhibition week |
+| 2027-01-26 | Republic Day |
+| 2027-02-19 | Chhatrapati Shivaji Maharaj Jayanti |
+| 2027-03-06 | Mahashivratri |
+| 2027-03-09 | Ramzan Id |
+| 2027-03-22 | Holi / Rangpanchami |
+| 2027-03-26 | Good Friday |
+| 2027-03-31 | Holiday (unnamed on the calendar) |
+| 2027-04-02 | End of semester; closing of internal marks |
 
 ---
-
 ## Security Notes
 
 - Passwords are hashed with **Node.js `crypto.scryptSync`** (salt length 16 bytes, key length 64 bytes). Plain-text passwords are never stored.
@@ -379,7 +375,7 @@ Private repository — all rights reserved.
 - **Admin Dashboard** — Access a comprehensive administrator panel by logging in with the reserved `admin` account (password: `god`).
   - **Users View**: Lists all active users, their account creation/last-update timestamps, and overall attendance percentages.
   - **All-User Calendar**: Displays color-coded dots representing active days/changes for different users. Click any day to see detailed user marks and scheduled events.
-  - **Detailed Stats**: View a complete tabular breakdown of all users, their activity timestamps, overall and individual course attendance percentages (AD, ABC, HUM, etc.), and counts of held, attended, missed, cancelled, and bunked classes.
+  - **Detailed Stats**: View a complete tabular breakdown of all users, their activity timestamps, overall and individual course attendance percentages (601, 602, 603, etc.), and counts of held, attended, missed, cancelled, and bunked classes.
 
 ### UI redesign
 
