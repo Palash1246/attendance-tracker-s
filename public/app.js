@@ -579,6 +579,7 @@ function renderDay() {
       const replacedBy  = isCancelled
         ? (state.records[key]?.[id]?.replacedBy || null)
         : null;
+      const replacementAttended = isCancelled && Boolean(replacedBy);
 
       const article = document.createElement("article");
       article.className = `class-item${isCancelled ? " cancelled" : ""}`;
@@ -591,7 +592,7 @@ function renderDay() {
           <span class="class-type-row"></span>
         </div>
         <div class="class-actions" data-date="${key}" data-id="${id}">
-          <button class="status-button attended ${actual === "attended" ? "active" : ""}" data-field="actual" data-value="attended" title="Attended">A</button>
+          <button class="status-button attended ${actual === "attended" || replacementAttended ? "active" : ""}" data-field="actual" data-value="attended" title="${replacementAttended ? "Replacement attended" : "Attended"}">A</button>
           <button class="status-button missed ${actual === "missed" ? "active" : ""}" data-field="actual" data-value="missed" title="Missed">M</button>
           <button class="status-button cancelled-btn ${isCancelled ? "active" : ""}" title="Cancelled">⊘</button>
           <button class="status-button bunk ${planned === "bunk" ? "active" : ""}" data-field="planned" data-value="bunk" title="Mandatory bunk" ${isCancelled ? "disabled" : ""}>B</button>
@@ -631,12 +632,18 @@ function renderDay() {
           const date    = parseDate(actionsDiv.dataset.date);
           const itm     = classes.find((e) => classId(e) === actionsDiv.dataset.id);
           const current = getStatus(date, itm, btn.dataset.field);
-          setStatus(date, itm, btn.dataset.field, current === btn.dataset.value ? null : btn.dataset.value);
-          // If un-cancelling, also clear any replacedBy
-          if (btn.dataset.field === "actual" && btn.dataset.value === "attended") {
-            const dk = toKey(date);
-            const eid = classId(itm);
-            if (state.records[dk]?.[eid]) delete state.records[dk][eid].replacedBy;
+          const dk = toKey(date);
+          const eid = classId(itm);
+          const hasReplacement = current === "cancelled" && Boolean(state.records[dk]?.[eid]?.replacedBy);
+
+          if (btn.dataset.field === "actual" && btn.dataset.value === "attended" && hasReplacement) {
+            // A marks the replacement as attended; keep the original slot cancelled.
+          } else {
+            setStatus(date, itm, btn.dataset.field, current === btn.dataset.value ? null : btn.dataset.value);
+            // If un-cancelling, also clear any replacedBy
+            if (btn.dataset.field === "actual" && btn.dataset.value === "attended") {
+              if (state.records[dk]?.[eid]) delete state.records[dk][eid].replacedBy;
+            }
           }
           await saveState();
           render();
